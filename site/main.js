@@ -92,7 +92,7 @@
       if (buy) {
         Object.assign(a, { href: buy.href, target: '_blank', rel: 'noopener' });
         // Built after the counter loads, so the goal is sent from here rather than from an attribute
-        a.addEventListener('click', () => window.minilytics?.('goal', 'sponsor_slot_click', { price: price }));
+        a.addEventListener('click', () => window.datamonster?.('goal', 'sponsor_slot_click', { price: price }));
       }
       a.setAttribute('aria-label', `Your startup here: $${price} a month, ${open} of ${slots} spots open`);
       a.insertAdjacentHTML('afterbegin', MEGAPHONE);

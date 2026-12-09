@@ -62,4 +62,4 @@ The demo's songs are public domain, as named in the Library of Congress National
 
 ## Analytics
 
-`index.html` loads the self-hosted Minilytics counter (`https://minilytics.jojomensah.com`, website ID `4o4d6s5u6q5j262l`). It runs on this page only: the island demo in `island/` and the app itself send nothing. Goals are named in `data-ml-goal` attributes (`download_click`, `github_click`, `coffee_click`, `sponsor_link_click`); the open sponsor cards are built in `main.js`, which sends `sponsor_slot_click` itself. The counter ignores localhost, so test on the deployed preview. The privacy note in `index.html` says so; keep the two in step.
+`index.html` loads the DataMonster counter (`https://datamonster.dev`, website ID `4o4d6s5u6q5j262l`). It runs on this page only: the island demo in `island/` and the app itself send nothing. Goals are named in `data-dm-goal` attributes (`download_click`, `github_click`, `coffee_click`, `sponsor_link_click`); the open sponsor cards are built in `main.js`, which sends `sponsor_slot_click` itself. The counter ignores localhost, so test on the deployed preview. The privacy note in `index.html` says so; keep the two in step.

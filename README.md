@@ -20,6 +20,16 @@ Tuck hangs from the top edge of your screen with music and lyrics, offline dicta
 
 </div>
 
+## Sponsors
+
+<a href="https://buymeacoffee.com/jojomensahh/membership">
+  <img src="./docs/screens/site/sponsors.svg" width="900" height="296" alt="Sponsor slots grid: DataMonster and seven available sponsor slots. Sponsor Tuck for $10 a month." />
+</a>
+
+<p align="center">
+  <a href="https://buymeacoffee.com/jojomensahh/membership"><strong>Sponsor Tuck — $10/month</strong></a> · <a href="https://datamonster.dev/?ref=tuck-readme">DataMonster</a>
+</p>
+
 ## What it holds
 
 <table>

@@ -9,6 +9,12 @@
       "url": "https://datamonster.dev",
       "tagline": "Know where your users are coming from",
       "logo": "img/sponsors/datamonster.svg"
+    },
+    {
+      "name": "Anansi",
+      "url": "https://anansi.jojomensah.com",
+      "tagline": "One library for everything you save",
+      "logo": "img/sponsors/anansi.png"
     }
   ]
 }
